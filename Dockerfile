@@ -1,4 +1,4 @@
-FROM debian:bullseye-slim AS rdkafka-builder
+FROM debian:bookworm-slim AS rdkafka-builder
 RUN apt-get update && apt-get install -yqq \
     build-essential \
     git \
